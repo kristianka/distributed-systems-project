@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { TriangleAlert } from "lucide-react";
 import { useWebSocket } from "../hooks";
 import { useNodeStatus } from "../context";
 import { RoomState } from "../types";
@@ -107,7 +108,7 @@ export function HomePage({ userId, username, nodeUrl, connectionFailed, onRetry 
                     <div className="bg-red-500/10 border border-red-500/30 rounded-lg p-4 mb-6">
                         <div className="flex items-center justify-between">
                             <div className="flex items-center gap-3">
-                                <span className="text-red-400 text-xl">⚠️</span>
+                                <TriangleAlert className="w-5 h-5 text-red-400 shrink-0" />
                                 <div>
                                     <p className="text-red-400 font-medium">Connection Failed</p>
                                     <p className="text-red-400/70 text-sm">
